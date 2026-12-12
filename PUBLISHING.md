@@ -12,7 +12,10 @@ already exists.
 (`0.133.0` ← `codex-cli 0.133.0`). `codexCliVersion` + `codexExperimental` in
 `package.json` record provenance. Never bump the patch for a packaging-only fix
 (it would imply a Codex surface that doesn't exist) — use a `-next.N` prerelease
-instead. See `README.md` § Versioning.
+instead. For example, for package `0.177.3-next.1` built from unchanged
+`0.177.3` sources, keep `codexCliVersion` and the README generated source at
+`0.177.3`. A prerelease generator still requires its exact version in both
+fields. See `README.md` § Versioning.
 
 ## One-time bootstrap (creates the package on npm)
 

@@ -40,7 +40,7 @@
   "scripts": {
     "generate": "${PWRDRVR_CODEX_BIN:-/Applications/Codex.app/Contents/Resources/codex} app-server generate-ts --out ./src --experimental",
     "regenerate": "bash scripts/regenerate.sh",
-    "typecheck": "node scripts/check-provenance.mjs && tsc --noEmit -p scripts/tsconfig.json"
+    "typecheck": "node --test scripts/version.test.mjs && node scripts/check-provenance.mjs && tsc --noEmit -p scripts/tsconfig.json"
   },
   "devDependencies": {
     "typescript": "^6.0.2"
