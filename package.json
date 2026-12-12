@@ -1,11 +1,11 @@
 {
   "name": "@pwrdrvr/codex-app-server-protocol",
-  "version": "0.174.0",
+  "version": "0.177.3",
   "description": "TypeScript types for the Codex App Server JSON-RPC protocol, generated from `codex app-server generate-ts --experimental`. The package version mirrors the Codex CLI version used to generate it; the experimental protocol surface is included.",
   "author": "PwrDrvr LLC",
   "license": "MIT",
   "type": "module",
-  "codexCliVersion": "0.174.0",
+  "codexCliVersion": "0.177.3",
   "codexExperimental": true,
   "keywords": [
     "codex",
@@ -40,7 +40,7 @@
   "scripts": {
     "generate": "${PWRDRVR_CODEX_BIN:-/Applications/Codex.app/Contents/Resources/codex} app-server generate-ts --out ./src --experimental",
     "regenerate": "bash scripts/regenerate.sh",
-    "typecheck": "tsc --noEmit -p tsconfig.json"
+    "typecheck": "node scripts/check-provenance.mjs && tsc --noEmit -p scripts/tsconfig.json"
   },
   "devDependencies": {
     "typescript": "^6.0.2"
